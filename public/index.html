@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Palette Picker</title>
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Color Palette Picker</h1>
+    </header>
+    
+    <main>
+      <section id="color-picker-section">
+        <div id="color-picker"></div>
+      </section>
+      
+      <section id="palette-manager-section">
+        <div id="palette-manager"></div>
+      </section>
+    </main>
+    
+    <div id="export-dialog" class="modal hidden"></div>
+  </div>
+  
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
